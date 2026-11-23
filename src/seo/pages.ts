@@ -44,7 +44,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant in Bangalore | FUE & DHI – Neo Follicle",
       "description": "Doctor-led FUE and DHI hair transplant in Bangalore, planned by Dr. Sandeep Mahapatra (MD Dermatology, certified DHI specialist). Get your graft estimate.",
@@ -76,7 +76,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": null,
-    "robots": "max-image-preview:large, noindex, follow",
+    "robots": "noindex, follow, max-image-preview:large",
     "og": {
       "title": "AI Hair Transplant Cost Calculator | Neo Follicle",
       "description": "Get a free AI hair assessment and an approximate hair transplant cost based on your hair loss stage and graft needs. Neo Follicle Clinic, Bangalore.",
@@ -108,7 +108,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/alopecia-areata-treatment-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Alopecia Areata Treatment in Bangalore | Neo Follicle",
       "description": "Sudden bald patches? Dermatologist-led alopecia areata treatment in Bangalore: diagnosis, steroid therapy, PRP and GFC to help regrow hair. Book a visit.",
@@ -140,7 +140,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/beard-transplant-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Beard Transplant in Bangalore | Grafts, Recovery & Results",
       "description": "Beard transplant in Bangalore for patchy or uneven beards: graft planning, recovery and before-and-after results, designed by Neo Follicle doctors.",
@@ -172,7 +172,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": null,
-    "robots": "max-image-preview:large, noindex, follow",
+    "robots": "noindex, follow, max-image-preview:large",
     "og": {
       "title": "Best Hair Transplant Clinic in Bangalore | Neo Follicle",
       "description": "Natural results and trusted care: 10,000+ hair transplants and 20+ years of expertise at Neo Follicle Bangalore. Call +91 97312 07940 to book.",
@@ -204,7 +204,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/best-hair-transplant-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Best Hair Transplant in Bangalore | Neo Follicle Clinic",
       "description": "FUE, DHI and NFT hair transplant in Bangalore by a certified DHI Specialist. Doctor-led planning, natural hairline design and personalised aftercare.",
@@ -236,7 +236,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-transplant-for-men-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant for Men in Bangalore | Neo Follicle Clinic",
       "description": "Direct hair transplant for men in Bangalore at Neo Follicle Clinic. Doctor-led planning, natural hairline design and long-term donor preservation.",
@@ -268,7 +268,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": null,
-    "robots": "max-image-preview:large, noindex, follow",
+    "robots": "noindex, follow, max-image-preview:large",
     "og": {
       "title": "Top Hair Transplant Surgeon in Bangalore | Neo Follicle",
       "description": "Dr. Sandeep Mahapatra: 10,000+ successful hair transplants and 20+ years of expertise. Book your consultation at Neo Follicle, Bangalore.",
@@ -300,7 +300,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/best-prp-hair-treatment-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "PRP Hair Treatment in Bangalore | Sessions & Results",
       "description": "PRP hair treatment in Bangalore to slow hair fall and thicken thinning hair, delivered by dermatologists at Neo Follicle. See sessions and results.",
@@ -332,7 +332,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/body-hair-transplant/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Body Hair Transplant – Neo Follicle Hair Transplant",
       "description": "Body hair transplant in Bangalore at Neo Follicle, considered when scalp donor hair is limited and only after medical evaluation of texture and growth.",
@@ -396,7 +396,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/celebrity-hair-transplant/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Celebrity Hair Transplant – Neo Follicle Hair Transplant",
       "description": "Neo Follicle is trusted by public figures for natural-looking hair restoration, camera-friendly density and privacy throughout the treatment journey.",
@@ -428,7 +428,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/contact-us/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Contact Neo Follicle Hair Transplant Clinic, Bangalore",
       "description": "Book a hair transplant or hair loss consultation at Neo Follicle, Marathahalli, Bengaluru. Call +91 97312 07940 or WhatsApp. Open daily except Tuesday.",
@@ -460,7 +460,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": null,
-    "robots": "max-image-preview:large, noindex, follow",
+    "robots": "noindex, follow, max-image-preview:large",
     "og": {
       "title": "Hair Transplant Cost in Bangalore | Neo Follicle",
       "description": "Get a clear, personalised hair transplant estimate based on graft count, baldness grade, donor quality and technique. Neo Follicle Clinic, Bangalore.",
@@ -492,7 +492,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/dandruff-treatment-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Dandruff Treatment in Bangalore | Neo Follicle",
       "description": "Tried every shampoo and still have dandruff? Get dermatologist-led dandruff and scalp treatment in Bangalore for lasting, flake-free relief at Neo Follicle.",
@@ -524,7 +524,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/donor-area-planning-hair-transplant/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Donor Area Planning in Hair Transplant | Neo Follicle Clinic",
       "description": "Learn why donor area planning is critical in hair transplant surgery, how over-harvesting damages the scalp, and how Neo Follicle Clinic protects donor hair.",
@@ -556,7 +556,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/dr-sandeep-mahapatra-hair-transplant-surgeon/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Dr. Sandeep Mahapatra – Hair Transplant Surgeon, Bangalore",
       "description": "Dr. Sandeep Mahapatra: Senior Dermatologist, Hair Transplant Surgeon and certified DHI Specialist (DHI Global, Greece) with 20+ years' experience.",
@@ -588,7 +588,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/exosome-hair-treatment-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Exosome Hair Treatment in Bangalore | Sessions & Results",
       "description": "Exosome hair treatment in Bangalore: who it suits, how many sessions are needed and how it compares with PRP and GFC. Planned by dermatologists at Neo Follicle.",
@@ -620,7 +620,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/eyebrow-restoration-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Eyebrow Transplant in Bangalore | Neo Follicle Clinic",
       "description": "Eyebrow transplant in Bangalore at Neo Follicle: fuller, natural-looking brows planned around hair direction, angle and density. See before-and-after results.",
@@ -652,7 +652,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/failed-hair-transplant-repair-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Failed Hair Transplant Repair in Bangalore | Revision",
       "description": "Failed hair transplant repair in Bangalore. Neo Follicle evaluates your previous transplant, donor condition and scalp health before planning a correction.",
@@ -684,7 +684,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/female-hair-loss/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Female Hair Loss: Causes, Diagnosis & Treatments",
       "description": "Understand female hair loss, widening part lines, PCOS, thyroid, stress, deficiencies, PRP, GFC and transplant options with Neo Follicle Bangalore.",
@@ -716,7 +716,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/female-hair-transplant-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Female Hair Transplant in Bangalore | Neo Follicle Clinic",
       "description": "Female hair transplant in Bangalore at Neo Follicle. Personalised planning for a widening part line, thinning crown or receding frontal hairline.",
@@ -748,7 +748,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/fue-hair-transplant-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "FUE Hair Transplant in Bangalore | Complete Guide",
       "description": "Learn how FUE hair transplant works, its benefits, recovery, scars, graft survival and what to expect at Neo Follicle Hair Transplant Clinic, Bangalore.",
@@ -780,7 +780,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/fue-vs-direct-hair-implantation/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "FUE vs Direct Hair Implantation: Which Is Better?",
       "description": "Understand FUE vs Direct Hair Implantation, key differences, cost, recovery, density, and which hair transplant technique may suit you best.",
@@ -812,7 +812,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/gfc-hair-treatment-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "GFC Hair Treatment in Bangalore | Sessions & Results",
       "description": "GFC hair treatment in Bangalore: sessions most patients need, results to expect and real before-and-after photos. Dermatologist-led at Neo Follicle.",
@@ -844,7 +844,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/gfc-vs-exosome-vs-qr678-hair-treatment/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "GFC vs Exosome vs QR678 Hair Treatment | Neo Follicle Clinic",
       "description": "Compare GFC, Exosome and QR678 hair treatments for hair loss. Learn benefits, safety, sessions and suitability from Neo Follicle Bangalore.",
@@ -876,7 +876,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": null,
-    "robots": "max-image-preview:large, noindex, follow",
+    "robots": "noindex, follow, max-image-preview:large",
     "og": {
       "title": "Free Hair Assessment | Neo Follicle Hair Transplant",
       "description": "Answer a few questions to get a free hair loss assessment and treatment guidance from the Neo Follicle team in Bangalore.",
@@ -908,7 +908,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-conditions-we-treat/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Conditions We Treat in Bangalore | Neo Follicle",
       "description": "Expert diagnosis and treatment in Bangalore for hair loss, thinning, pattern baldness, alopecia areata, dandruff and scalp conditions at Neo Follicle.",
@@ -940,7 +940,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-loss-treatment-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Loss Treatment in Bangalore | Neo Follicle Clinic",
       "description": "Advanced hair loss treatment in Bangalore for men and women. PRP, GFC, QR678, exosomes, LLLT, alopecia, dandruff and scalp treatments.",
@@ -972,7 +972,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-transplant-cost-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant Cost in Bangalore (2026) | Neo Follicle",
       "description": "Hair transplant cost in Bangalore depends on grafts, baldness grade and donor quality. Neo Follicle discusses pricing after a full scalp and donor assessment.",
@@ -1004,7 +1004,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-transplant-for-receding-hairline/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant for Receding Hairline in Bangalore",
       "description": "Learn when a receding hairline needs medical treatment or hair transplant. Expert guidance by Dr Sandeep Mahapatra of Neo Follicle Transplant Clinic, Bangalore.",
@@ -1036,7 +1036,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-transplant-india-international-patients/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant in India for International Patients",
       "description": "Planning a hair transplant in India? Why international patients choose Neo Follicle Bangalore: safe, affordable, English-speaking, doctor-led care.",
@@ -1068,7 +1068,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-transplant-medical-tourism-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant Medical Tourism in Bangalore | Neo Follicle",
       "description": "Travelling to India for a hair transplant? Neo Follicle Bangalore offers doctor-led FUE and DHI, transparent pricing and support for international patients.",
@@ -1100,7 +1100,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-transplant-myths-vs-facts/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant Myths vs Facts: What Is Really True?",
       "description": "Dr. Sandeep Mahapatra busts common hair transplant myths and explains the real medical facts about safety, results, recovery, cost, and long-term care.",
@@ -1132,7 +1132,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-transplant-recovery-timeline/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant Recovery Timeline: Month-by-Month Guide",
       "description": "The hair transplant recovery timeline month by month: scabs, shedding, new growth, density and final results, explained by Neo Follicle Bangalore.",
@@ -1164,7 +1164,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/how-many-grafts-do-i-need-for-hair-transplant/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "How Many Grafts Do I Need for Hair Transplant?",
       "description": "How hair transplant grafts are calculated from baldness stage, donor density, hair thickness and coverage goals. An expert guide by Neo Follicle Bangalore.",
@@ -1196,7 +1196,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/how-to-choose-the-best-hair-transplant-clinic-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "How to Choose the Best Hair Transplant Clinic in Bangalore",
       "description": "Learn how to choose the best hair transplant clinic in Bangalore with expert tips on surgeon involvement, safety, graft count, hygiene, cost, and red flags.",
@@ -1228,7 +1228,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/image-gallery/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant Before & After Photos | Neo Follicle",
       "description": "Real before and after results of hair transplant, beard, eyebrow, female hair restoration and PRP/GFC treatments at Neo Follicle Clinic, Bangalore.",
@@ -1260,7 +1260,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/is-hair-transplant-painful/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Is a Hair Transplant Painful? What to Expect",
       "description": "Worried about hair transplant pain? Dr. Sandeep Mahapatra explains what you feel before, during, and after a hair transplant in Bangalore.",
@@ -1292,7 +1292,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/is-hair-transplant-permanent/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Is a Hair Transplant Permanent? | Dr Sandeep Mahapatra",
       "description": "Learn why transplanted hair can last permanently, how donor dominance works, and why protecting native hair matters for long-term results.",
@@ -1324,7 +1324,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/low-level-laser-therapy/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Low Level Laser Hair Therapy in Bangalore | Neo Follicle",
       "description": "Low level laser therapy (LLLT) in Bangalore: a comfortable, non-surgical way to stimulate follicles and slow hair fall, supervised by dermatologists.",
@@ -1388,7 +1388,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/male-pattern-hair-loss/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Male Pattern Hair Loss: Stages, Causes & Treatment",
       "description": "Understand male pattern hair loss, Norwood stages, DHT causes, medical treatments, PRP, GFC, and hair transplant options in Bangalore.",
@@ -1420,7 +1420,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/medical-treatments-for-hair-loss/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Medical Treatments for Hair Loss in Bangalore | Neo Follicle",
       "description": "Learn dermatologist-guided medical treatments for hair loss, including Minoxidil, Finasteride, PRP, GFC, Exosome Therapy and QR678 at Neo Follicle Bangalore.",
@@ -1452,7 +1452,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/natural-hairline-design-hair-transplants/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Natural Hairline Design in Hair Transplants | Neo Follicle",
       "description": "Learn how natural hairline design in hair transplants creates soft, age-appropriate, undetectable results at Neo Follicle Hair Transplant Clinic, Bangalore.",
@@ -1516,7 +1516,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/nft-brochure/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Download the Neo Follicle Hair Transplant Brochure",
       "description": "Download the Neo Follicle hair transplant brochure: procedures, the NFT technique, what to expect and how to plan your consultation in Bangalore.",
@@ -1548,7 +1548,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/our-blogs/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant & Hair Loss Blog | Neo Follicle",
       "description": "Expert guides on hair transplants, hair loss, costs, recovery and treatments like PRP, GFC and exosomes, from Dr. Sandeep Mahapatra and Neo Follicle.",
@@ -1580,7 +1580,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/privacy-policy/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Privacy Policy | Neo Follicle Hair Transplant",
       "description": "How Neofollicle and Neofertility Clinic LLP collects, uses and protects the personal information you share through the Neo Follicle website.",
@@ -1612,7 +1612,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/prp-vs-gfc-for-hair-loss/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "PRP vs GFC for Hair Loss in Bangalore | Neo Follicle",
       "description": "Compare PRP and GFC hair treatments in Bangalore, including benefits, sessions, comfort, cost, and which option may suit your stage of hair loss.",
@@ -1644,7 +1644,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/qr678-hair-treatment-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "QR678 Hair Treatment in Bangalore | Neo Follicle",
       "description": "QR678 Neo hair treatment in Bangalore: a clinically tested peptide therapy to reduce hair fall and regrow thinning hair, delivered by Neo Follicle doctors.",
@@ -1708,7 +1708,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/scalp-micropigmentation-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Scalp Micropigmentation (SMP) in Bangalore | Neo Follicle",
       "description": "Scalp micropigmentation in Bangalore for the look of a fuller head or a crisp shaved style without surgery. Natural, long-lasting SMP at Neo Follicle.",
@@ -1740,7 +1740,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/stem-cell-therapy-for-hair-loss-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Stem Cell Therapy for Hair Loss in Bangalore | Neo Follicle",
       "description": "Stem cell therapy for hair loss in Bangalore: a regenerative, non-surgical treatment to revive weak follicles and improve density, led by dermatologists.",
@@ -1772,7 +1772,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/terms-of-use/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Terms of Use | Neo Follicle Hair Transplant",
       "description": "The terms governing your use of the Neo Follicle website and services, operated by Neofollicle and Neofertility Clinic LLP, Bangalore.",
@@ -1804,7 +1804,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": null,
-    "robots": "max-image-preview:large, noindex, follow",
+    "robots": "noindex, follow, max-image-preview:large",
     "og": {
       "title": "Thank You | Neo Follicle Hair Transplant",
       "description": "Thank you. Your hair analysis report will reach your email in 2–3 minutes and our team will contact you shortly.",
@@ -1836,7 +1836,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/unethical-practices-in-hair-transplantation/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Unethical Hair Transplant Practices: What Patients Must Know",
       "description": "Learn how to identify unethical hair transplant practices, fake graft counts, ghost surgeons, and misleading results before choosing a clinic in Bangalore.",
@@ -1868,7 +1868,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/unshaven-hair-transplant/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Unshaven (No-Shave) FUE Hair Transplant in Bangalore",
       "description": "No-shave FUE hair transplant in Bangalore: who qualifies, how many grafts are possible without shaving, recovery and results. Assessment at Neo Follicle.",
@@ -1900,7 +1900,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/video-gallery/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant Videos & Patient Stories | Neo Follicle",
       "description": "Watch hair transplant procedures, patient journeys and expert answers on hair loss treatments from Dr. Sandeep Mahapatra at Neo Follicle, Bangalore.",
@@ -1932,7 +1932,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/why-hair-transplants-fail/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Why Hair Transplants Fail: Causes, Signs & Prevention",
       "description": "Learn why hair transplants fail, common warning signs, and how Neo Follicle in Bangalore protects graft survival with safe surgical protocols.",
@@ -1964,7 +1964,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/beard-transplant-who-it-suits-recovery/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Beard Transplant: Who It Suits and What to Expect",
       "description": "A clear guide to beard transplant: who may be a candidate, how the procedure works, recovery, results and what affects the cost.",
@@ -1996,7 +1996,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/dhi-hair-transplant-process-recovery/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "DHI Hair Transplant: Process, Recovery and Suitability",
       "description": "How a DHI hair transplant works, how it differs from FUE, recovery, who may be suitable and what to ask your hair transplant surgeon.",
@@ -2028,7 +2028,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/dutexome-hair-treatment-in-bangalore/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Dutexome Hair Treatment in Bangalore | Neo Follicle",
       "description": "Explore Dutexome hair treatment in Bangalore at Neo Follicle, a doctor-led microneedling protocol for selected patients with early to moderate hair thinning.",
@@ -2060,7 +2060,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/gfc-hair-treatment-who-it-may-suit/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "GFC Hair Treatment: What It Is and Who It May Suit",
       "description": "Understand GFC hair treatment: how growth factor concentrate works, how it differs from PRP, who may benefit and what the evidence shows.",
@@ -2092,7 +2092,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/hair-transplant-cost-bangalore-what-decides-price/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Hair Transplant Cost in Bangalore: What Affects It",
       "description": "Learn what decides hair transplant cost in Bangalore, from graft numbers to donor hair, and how to compare quotes and get an estimate for your case.",
@@ -2124,7 +2124,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/how-to-stop-hair-fall-causes-treatments/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "How to Stop Hair Fall: Causes and Treatments",
       "description": "Wondering how to stop hair fall? Learn the common causes, sensible first steps, medical options and when to see a doctor for hair loss.",
@@ -2156,7 +2156,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/media-coverage/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "Media Coverage | Dr. Sandeep Mahapatra, Neo Follicle",
       "description": "Press coverage of Dr. Sandeep Mahapatra and Neo Follicle Bangalore - authored articles, expert commentary and features in News18, Femina and Business Standard.",
@@ -2188,7 +2188,7 @@ export const pages: PageSeo[] = [
     "needsRewrite": false,
     "descFlagReason": null,
     "canonical": "https://neofollicletransplant.com/prp-hair-treatment-how-it-works/",
-    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
     "og": {
       "title": "PRP Hair Treatment: How It Works and What to Expect",
       "description": "A plain guide to PRP hair treatment: how it works, who may benefit, sessions, safety, what affects cost and what the evidence shows.",

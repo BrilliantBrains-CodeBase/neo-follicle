@@ -26,7 +26,7 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { ASSETS, BRAND, SEO } from '../src/config/site.ts'
+import { ASSETS, BRAND, SEO, withIndexDirectives } from '../src/config/site.ts'
 import { normalizeGraph } from './seo/entity-graph.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -188,7 +188,7 @@ function finalise(page) {
     description,
     needsRewrite: o.description ? false : page.needsRewrite,
     descFlagReason: o.description ? null : page.descFlagReason,
-    robots: o.robots ?? page.robots,
+    robots: withIndexDirectives(o.robots ?? page.robots),
     og: {
       ...page.og,
       title,

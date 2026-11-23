@@ -100,6 +100,7 @@ function buildHead(page, body = '') {
   h += prop('og:locale', page.og.locale)
   h += prop('og:site_name', page.og.siteName)
   h += prop('og:image', page.og.image)
+  h += prop('og:image:secure_url', page.og.image)
   h += prop('og:image:type', 'image/jpeg')
   h += prop('og:image:width', page.og.imageWidth)
   h += prop('og:image:height', page.og.imageHeight)

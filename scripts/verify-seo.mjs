@@ -23,7 +23,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
-import { ANALYTICS, SEO } from '../src/config/site.ts'
+import { ANALYTICS, SEO, withIndexDirectives } from '../src/config/site.ts'
 import { BROKEN_IMAGE_MAP } from './seo/entity-graph.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -87,7 +87,7 @@ const expected = [
     ...p,
     title: o.title ?? p.title,
     description: o.description ?? p.description,
-    robots: o.robots ?? p.robots,
+    robots: withIndexDirectives(o.robots ?? p.robots),
     inSitemap: o.inSitemap ?? p.inSitemap,
   }
 })

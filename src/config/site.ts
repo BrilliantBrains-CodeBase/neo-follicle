@@ -472,9 +472,9 @@ export const SEO = {
   defaultDescription:
     'Get direct hair transplant in Bangalore at Neo Follicle Clinic under Dr. Sandeep Mahapatra. Natural hairline, careful graft handling, and personalized planning.',
 
-  defaultRobots: 'max-image-preview:large, max-snippet:-1, max-video-preview:-1',
+  defaultRobots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   /** The 6 ad landing pages. They also carry NO canonical -- absence is captured state. */
-  noindexRobots: 'max-image-preview:large, noindex, follow',
+  noindexRobots: 'noindex, follow, max-image-preview:large',
 
   twitterCard: 'summary_large_image',
 
@@ -484,6 +484,22 @@ export const SEO = {
    */
   trailingSlash: true,
 } as const
+
+/**
+ * Every robots meta states index/noindex and follow/nofollow up front.
+ * Google treats a missing directive as index, follow, but SEO audit tools
+ * report a robots tag without them as "not present". The WordPress capture
+ * carried only the max-* preview directives, so they are prepended here
+ * (gen-seo and verify-seo both call this, so they cannot drift).
+ */
+export function withIndexDirectives(robots: string): string {
+  const parts = robots.split(',').map((d) => d.trim()).filter(Boolean)
+  const lower = parts.map((d) => d.toLowerCase())
+  const index = lower.includes('noindex') ? 'noindex' : 'index'
+  const follow = lower.includes('nofollow') ? 'nofollow' : 'follow'
+  const rest = parts.filter((_, i) => !['index', 'noindex', 'follow', 'nofollow'].includes(lower[i]))
+  return [index, follow, ...rest].join(', ')
+}
 
 /** Absolute URL from a site-relative path. Pass paths with their trailing slash. */
 export const absoluteUrl = (path: string) => `${SEO.origin}${path}`
