@@ -227,17 +227,29 @@ export default function ContactUs({
 
     setStatus('sending')
     try {
+      const body = JSON.stringify({
+        ...data,
+        ...readAttribution(),
+        form: formId,
+        page: window.location.href,
+        referrer: document.referrer,
+      })
+      // Mirror the lead to the CRM. Fire-and-forget: a CRM failure must never
+      // block the visitor, and `keepalive` lets it finish after we navigate.
+      // Honeypot hits are not forwarded.
+      if (!data.website) {
+        void fetch(FORMS.crmEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body,
+          keepalive: true,
+        }).catch(() => {})
+      }
       // `text/plain` keeps this a CORS simple request. See FORMS.leadEndpoint.
       const response = await fetch(FORMS.leadEndpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({
-          ...data,
-          ...readAttribution(),
-          form: formId,
-          page: window.location.href,
-          referrer: document.referrer,
-        }),
+        body,
       })
       if (!response.ok) throw new Error(String(response.status))
       // Apps Script answers 200 even when it rejects the lead; the verdict is in the body.

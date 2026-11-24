@@ -188,6 +188,14 @@ export const FORMS = {
    */
   leadEndpoint:
     'https://script.google.com/macros/s/AKfycbwk8voM1hjMtsR7NeQ5--0s07u27lIlXOwm0_OMjGo1eazh1TW8czT9Fh9i6-r93RzG/exec',
+  /**
+   * CRM form-integration endpoint. Every lead is also POSTed here, in parallel
+   * with the Apps Script call, fire-and-forget (a CRM failure never blocks the
+   * visitor). Same `text/plain` JSON body as leadEndpoint. The `key` is a
+   * form-integration key and ships in the public bundle, like leadEndpoint.
+   */
+  crmEndpoint:
+    'https://chatbot.neofollicletransplant.com/v1/integrations/forms/dba8ff16-6fa1-49be-a3dc-95dc8724f87c?key=F9xWWTDl9JYASV1H-MrjXhA5TywRBwvRakuJuDQ7mvI',
 } as const
 
 // --- social profiles ------------------------------------------------------
