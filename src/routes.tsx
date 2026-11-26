@@ -90,6 +90,7 @@ export const appRoutes: AppRoute[] = [
   { path: '/unshaven-hair-transplant/', load: () => import('./pages/unshaven-hair-transplant'), slug: 'unshaven-hair-transplant' },
   { path: '/video-gallery/', load: () => import('./pages/video-gallery'), slug: 'video-gallery' },
   { path: '/why-hair-transplants-fail/', load: () => import('./pages/why-hair-transplants-fail'), slug: 'why-hair-transplants-fail' },
+  { path: '/why-surgical-magnification-matters-in-hair-transplant-surgery/', load: () => import('./pages/why-surgical-magnification-matters-in-hair-transplant-surgery'), slug: 'why-surgical-magnification-matters-in-hair-transplant-surgery' },
 ]
 
 export { Layout, NotFound }

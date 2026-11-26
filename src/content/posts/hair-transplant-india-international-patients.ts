@@ -4758,9 +4758,9 @@ const post: Post = {
     }
   ],
   "related": [
+    "why-surgical-magnification-matters-in-hair-transplant-surgery",
     "dhi-hair-transplant-process-recovery",
-    "beard-transplant-who-it-suits-recovery",
-    "gfc-hair-treatment-who-it-may-suit"
+    "beard-transplant-who-it-suits-recovery"
   ]
 }
 

@@ -656,9 +656,9 @@ const post: Post = {
     }
   ],
   "related": [
+    "why-surgical-magnification-matters-in-hair-transplant-surgery",
     "dhi-hair-transplant-process-recovery",
-    "hair-transplant-cost-bangalore-what-decides-price",
-    "donor-area-planning-hair-transplant"
+    "hair-transplant-cost-bangalore-what-decides-price"
   ]
 }
 

@@ -695,9 +695,9 @@ const post: Post = {
     }
   ],
   "related": [
+    "why-surgical-magnification-matters-in-hair-transplant-surgery",
     "donor-area-planning-hair-transplant",
-    "hair-transplant-myths-vs-facts",
-    "is-hair-transplant-painful"
+    "hair-transplant-myths-vs-facts"
   ]
 }
 

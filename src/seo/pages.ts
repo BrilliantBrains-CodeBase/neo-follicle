@@ -2242,6 +2242,38 @@ export const pages: PageSeo[] = [
     "h1": "Thank You",
     "inSitemap": false,
     "lastmod": "2026-11-04T10:41:51+05:30"
+  },
+  {
+    "slug": "why-surgical-magnification-matters-in-hair-transplant-surgery",
+    "path": "/why-surgical-magnification-matters-in-hair-transplant-surgery/",
+    "type": "post",
+    "title": "Why Magnification Matters in Hair Transplant Surgery",
+    "description": "Learn why magnification matters in hair transplant surgery, from hairline design to graft angle in the crown, and what to ask your surgeon.",
+    "needsRewrite": false,
+    "descFlagReason": null,
+    "canonical": "https://neofollicletransplant.com/why-surgical-magnification-matters-in-hair-transplant-surgery/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og": {
+      "title": "Why Magnification Matters in Hair Transplant Surgery",
+      "description": "Learn why magnification matters in hair transplant surgery, from hairline design to graft angle in the crown, and what to ask your surgeon.",
+      "url": "https://neofollicletransplant.com/why-surgical-magnification-matters-in-hair-transplant-surgery/",
+      "type": "article",
+      "image": "https://neofollicletransplant.com/og/why-surgical-magnification-matters-in-hair-transplant-surgery.jpg",
+      "siteName": "Neo Follicle Hair Transplant",
+      "locale": "en_IN",
+      "imageAlt": "Why Surgical Magnification Matters in Hair Transplant Surgery",
+      "imageWidth": 1200,
+      "imageHeight": 630
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Why Magnification Matters in Hair Transplant Surgery",
+      "description": "Learn why magnification matters in hair transplant surgery, from hairline design to graft angle in the crown, and what to ask your surgeon.",
+      "image": "https://neofollicletransplant.com/og/why-surgical-magnification-matters-in-hair-transplant-surgery.jpg"
+    },
+    "h1": "Why Surgical Magnification Matters in Hair Transplant Surgery",
+    "inSitemap": true,
+    "lastmod": "2026-11-26T09:00:00+05:30"
   }
 ]
 

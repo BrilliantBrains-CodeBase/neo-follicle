@@ -8,6 +8,29 @@ import type { PostSummary } from './types'
 
 export const postSummaries: PostSummary[] = [
   {
+    "slug": "why-surgical-magnification-matters-in-hair-transplant-surgery",
+    "path": "/why-surgical-magnification-matters-in-hair-transplant-surgery/",
+    "title": "Why Surgical Magnification Matters in Hair Transplant Surgery",
+    "excerpt": "Learn why magnification matters in hair transplant surgery, from hairline design to graft angle in the crown, and what to ask your surgeon.",
+    "summary": "",
+    "category": "Hair Transplant",
+    "datePublished": "2026-11-26T09:00:00+05:30",
+    "dateModified": "2026-11-26T09:00:00+05:30",
+    "readingMinutes": 7,
+    "card": {
+      "src": "/blog/why-surgical-magnification-matters-in-hair-transplant-surgery.webp",
+      "alt": "Surgical loupes mounted on protective eyewear used during hair transplant surgery",
+      "width": 1200,
+      "height": 628
+    },
+    "hero": {
+      "src": "/blog/why-surgical-magnification-matters-in-hair-transplant-surgery-hero.webp",
+      "alt": "Surgical loupes mounted on protective eyewear used during hair transplant surgery",
+      "width": 1600,
+      "height": 837
+    }
+  },
+  {
     "slug": "dhi-hair-transplant-process-recovery",
     "path": "/dhi-hair-transplant-process-recovery/",
     "title": "DHI Hair Transplant: Process, Recovery and Suitability",

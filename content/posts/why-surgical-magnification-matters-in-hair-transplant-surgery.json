@@ -1,0 +1,11 @@
+{
+  "$comment": "Authored post. The article body is in the sibling .html file; SEO metadata and JSON-LD are in content/seo/why-surgical-magnification-matters-in-hair-transplant-surgery.json.",
+  "title": "Why Surgical Magnification Matters in Hair Transplant Surgery",
+  "excerpt": "Learn why magnification matters in hair transplant surgery, from hairline design to graft angle in the crown, and what to ask your surgeon.",
+  "summary": "",
+  "category": "Hair Transplant",
+  "image": {
+    "file": "images/why-surgical-magnification-matters-in-hair-transplant-surgery.png",
+    "alt": "Surgical loupes mounted on protective eyewear used during hair transplant surgery"
+  }
+}
