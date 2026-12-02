@@ -104,7 +104,7 @@ const data: TreatmentPageData = {
       ],
       image: img(
         'hairline-marking',
-        'A clinician in a mask and gloves drawing a hairline design on a man’s forehead, with magnified scalp images on a monitor behind.',
+        'A doctor marking a planned hairline on a male patient’s forehead while the patient holds a hand mirror.',
         768,
         960,
       ),

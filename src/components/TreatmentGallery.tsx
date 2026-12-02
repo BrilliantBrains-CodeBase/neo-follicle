@@ -139,9 +139,9 @@ const CATEGORIES = [
     alt: 'A clinician performing a female hair restoration treatment along the frontal hairline.',
   },
   {
-    label: 'Female Hair Restoration',
+    label: 'Eyebrow Restoration',
     img: '/gallery/female-restoration.webp',
-    alt: 'A clinician performing female hair restoration along a patient’s frontal hairline.',
+    alt: 'A gloved clinician implanting hair along a patient’s eyebrow during an eyebrow restoration procedure.',
   },
   {
     label: 'Failed Repair',

@@ -57,13 +57,13 @@ export default function InternationalPatients() {
           className="lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:h-full lg:self-stretch"
         >
           <img
-            src="/international-patients/section.webp"
-            alt="International patient care at Neo Follicle Hair Transplant Clinic in Bangalore."
-            width={1149}
-            height={768}
+            src="/treatments/hair-transplant-medical-tourism-in-bangalore/hairline-marking.webp"
+            alt="A doctor marking a planned hairline on a male patient’s forehead while the patient holds a hand mirror."
+            width={768}
+            height={960}
             loading="lazy"
             decoding="async"
-            className="aspect-[4/3] h-full w-full rounded object-cover object-center md:aspect-[16/9] lg:aspect-auto lg:min-h-[420px]"
+            className="aspect-[4/3] h-full w-full rounded object-cover object-top md:aspect-[16/9] lg:aspect-auto lg:min-h-[420px]"
           />
         </Reveal>
 
