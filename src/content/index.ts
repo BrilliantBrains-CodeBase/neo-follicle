@@ -8,6 +8,29 @@ import type { PostSummary } from './types'
 
 export const postSummaries: PostSummary[] = [
   {
+    "slug": "hair-transplant-for-women-causes-candidacy",
+    "path": "/hair-transplant-for-women-causes-candidacy/",
+    "title": "Hair Transplant for Women: Causes, Candidacy and Options",
+    "excerpt": "Learn why women lose hair, who may be a candidate for a hair transplant for women, the limited-shave option and non-surgical treatments.",
+    "summary": "",
+    "category": "Hair Transplant",
+    "datePublished": "2026-12-03T09:00:00+05:30",
+    "dateModified": "2026-12-03T09:00:00+05:30",
+    "readingMinutes": 6,
+    "card": {
+      "src": "/blog/hair-transplant-for-women-causes-candidacy.webp",
+      "alt": "Illustration of common patterns of hair thinning in women",
+      "width": 1200,
+      "height": 628
+    },
+    "hero": {
+      "src": "/blog/hair-transplant-for-women-causes-candidacy-hero.webp",
+      "alt": "Illustration of common patterns of hair thinning in women",
+      "width": 1600,
+      "height": 837
+    }
+  },
+  {
     "slug": "why-surgical-magnification-matters-in-hair-transplant-surgery",
     "path": "/why-surgical-magnification-matters-in-hair-transplant-surgery/",
     "title": "Why Surgical Magnification Matters in Hair Transplant Surgery",

@@ -3841,8 +3841,8 @@ const post: Post = {
   ],
   "related": [
     "hair-transplant-for-receding-hairline",
-    "gfc-hair-treatment-who-it-may-suit",
-    "fue-vs-direct-hair-implantation"
+    "hair-transplant-for-women-causes-candidacy",
+    "gfc-hair-treatment-who-it-may-suit"
   ]
 }
 

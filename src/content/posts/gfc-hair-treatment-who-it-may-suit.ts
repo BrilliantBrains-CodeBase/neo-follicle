@@ -643,7 +643,7 @@ const post: Post = {
   "related": [
     "how-to-stop-hair-fall-causes-treatments",
     "prp-vs-gfc-for-hair-loss",
-    "prp-hair-treatment-how-it-works"
+    "hair-transplant-for-women-causes-candidacy"
   ]
 }
 

@@ -2116,6 +2116,38 @@ export const pages: PageSeo[] = [
     "lastmod": "2026-10-23T09:00:00+05:30"
   },
   {
+    "slug": "hair-transplant-for-women-causes-candidacy",
+    "path": "/hair-transplant-for-women-causes-candidacy/",
+    "type": "post",
+    "title": "Hair Transplant for Women: Causes, Candidacy, Options",
+    "description": "Learn why women lose hair, who may be a candidate for a hair transplant for women, the limited-shave option and non-surgical treatments.",
+    "needsRewrite": false,
+    "descFlagReason": null,
+    "canonical": "https://neofollicletransplant.com/hair-transplant-for-women-causes-candidacy/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og": {
+      "title": "Hair Transplant for Women: Causes, Candidacy, Options",
+      "description": "Learn why women lose hair, who may be a candidate for a hair transplant for women, the limited-shave option and non-surgical treatments.",
+      "url": "https://neofollicletransplant.com/hair-transplant-for-women-causes-candidacy/",
+      "type": "article",
+      "image": "https://neofollicletransplant.com/og/hair-transplant-for-women-causes-candidacy.jpg",
+      "siteName": "Neo Follicle Hair Transplant",
+      "locale": "en_IN",
+      "imageAlt": "Hair Transplant for Women: Causes, Candidacy and Options",
+      "imageWidth": 1200,
+      "imageHeight": 630
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Hair Transplant for Women: Causes, Candidacy, Options",
+      "description": "Learn why women lose hair, who may be a candidate for a hair transplant for women, the limited-shave option and non-surgical treatments.",
+      "image": "https://neofollicletransplant.com/og/hair-transplant-for-women-causes-candidacy.jpg"
+    },
+    "h1": "Hair Transplant for Women: Causes, Candidacy and Options",
+    "inSitemap": true,
+    "lastmod": "2026-12-03T09:00:00+05:30"
+  },
+  {
     "slug": "how-to-stop-hair-fall-causes-treatments",
     "path": "/how-to-stop-hair-fall-causes-treatments/",
     "type": "post",

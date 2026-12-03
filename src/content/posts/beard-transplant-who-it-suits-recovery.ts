@@ -656,9 +656,9 @@ const post: Post = {
     }
   ],
   "related": [
+    "hair-transplant-for-women-causes-candidacy",
     "why-surgical-magnification-matters-in-hair-transplant-surgery",
-    "dhi-hair-transplant-process-recovery",
-    "hair-transplant-cost-bangalore-what-decides-price"
+    "dhi-hair-transplant-process-recovery"
   ]
 }
 

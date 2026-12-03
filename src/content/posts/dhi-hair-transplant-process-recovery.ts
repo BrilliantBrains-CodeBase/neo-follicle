@@ -640,7 +640,7 @@ const post: Post = {
   "related": [
     "why-surgical-magnification-matters-in-hair-transplant-surgery",
     "hair-transplant-for-receding-hairline",
-    "beard-transplant-who-it-suits-recovery"
+    "hair-transplant-for-women-causes-candidacy"
   ]
 }
 

@@ -55,6 +55,7 @@ export const appRoutes: AppRoute[] = [
   { path: '/hair-transplant-cost-in-bangalore/', load: () => import('./pages/hair-transplant-cost-in-bangalore'), slug: 'hair-transplant-cost-in-bangalore' },
   { path: '/hair-transplant-for-men-in-bangalore/', load: () => import('./pages/hair-transplant-for-men-in-bangalore'), slug: 'hair-transplant-for-men-in-bangalore' },
   { path: '/hair-transplant-for-receding-hairline/', load: () => import('./pages/hair-transplant-for-receding-hairline'), slug: 'hair-transplant-for-receding-hairline' },
+  { path: '/hair-transplant-for-women-causes-candidacy/', load: () => import('./pages/hair-transplant-for-women-causes-candidacy'), slug: 'hair-transplant-for-women-causes-candidacy' },
   { path: '/hair-transplant-india-international-patients/', load: () => import('./pages/hair-transplant-india-international-patients'), slug: 'hair-transplant-india-international-patients' },
   { path: '/hair-transplant-medical-tourism-in-bangalore/', load: () => import('./pages/hair-transplant-medical-tourism-in-bangalore'), slug: 'hair-transplant-medical-tourism-in-bangalore' },
   { path: '/hair-transplant-myths-vs-facts/', load: () => import('./pages/hair-transplant-myths-vs-facts'), slug: 'hair-transplant-myths-vs-facts' },
