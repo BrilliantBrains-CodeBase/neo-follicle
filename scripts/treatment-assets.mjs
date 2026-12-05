@@ -48,6 +48,11 @@ export const TREATMENT_IMAGES = {
       { from: u('2025/03/NFT-Hair-Trnsplant-Before-After-Image-1.jpg'), alt: 'Before and after a direct hair transplant at Neo Follicle.' },
       { from: u('2025/03/NFT-Hair-Transplant-Before-After-Images-2.jpg'), alt: 'Before and after hairline restoration at Neo Follicle.' },
       { from: u('2025/03/NFT-Hair-Trnsplant-Before-After-Image-3.jpg'), alt: 'Before and after crown density restoration at Neo Follicle.' },
+      // Client-supplied DHI before/after composites, delivered 5 Dec 2026.
+      { local: 'content/treatments/images/dhi-before-after-5500-grafts.png', alt: 'DHI hair transplant at Neo Follicle, 5500 grafts: a bald crown before, then regrowth at 7 months and full coverage at 1 year.' },
+      { local: 'content/treatments/images/dhi-before-after-5000-grafts.png', alt: 'DHI hair transplant at Neo Follicle, 5000 grafts, for an NRI patient from Australia: thinning crown before, then denser coverage 13 months after.' },
+      { local: 'content/treatments/images/dhi-before-after-4000-grafts.png', alt: 'DHI hair transplant at Neo Follicle, 4000 grafts: receded frontal hairline before, then a restored hairline 8 months after.' },
+      { local: 'content/treatments/images/dhi-before-after-15-days.png', alt: 'DHI hair transplant at Neo Follicle: thinning frontal scalp before, then the shaved, healing scalp 15 days after surgery.' },
     ],
   },
 
@@ -216,6 +221,8 @@ export const TREATMENT_IMAGES = {
       { from: u('2025/04/exosome-before-after-1.jpg'), alt: 'Before and after exosome therapy at Neo Follicle.' },
       { from: u('2025/04/exosome-before-after-2.jpg'), alt: 'Before and after exosome therapy showing improved density at Neo Follicle.' },
       { from: u('2025/04/exosome-before-after-3.jpg'), alt: 'Before and after exosome therapy across the crown at Neo Follicle.' },
+      // Client-supplied before/after composite, delivered 5 Dec 2026.
+      { local: 'content/treatments/images/exosome-before-after-8-sessions.png', alt: 'Before and after 8 sessions of exosome therapy at Neo Follicle: a widened parting with visible scalp, then denser hair along the same parting.' },
     ],
   },
 

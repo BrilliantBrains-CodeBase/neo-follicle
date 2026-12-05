@@ -427,8 +427,17 @@ function Results({ section, ground }: { section: Extract<TreatmentSection, { kin
           section.images.length === 1 ? 'md:mx-auto md:w-full md:max-w-2xl' : 'md:grid-cols-2 lg:grid-cols-3'
         }`}
       >
-        {section.images.map((image: TreatmentImage, i) => (
-          <Reveal as="li" key={image.src} delay={i * 100} className={SLIDE}>
+        {/* A lone photograph in the last three-column row (four or seven
+            results) sits in the middle cell rather than stranded left. */}
+        {section.images.map((image: TreatmentImage, i, all) => (
+          <Reveal
+            as="li"
+            key={image.src}
+            delay={i * 100}
+            className={
+              all.length > 1 && all.length % 3 === 1 && i === all.length - 1 ? `${SLIDE} lg:col-start-2` : SLIDE
+            }
+          >
             <img
               src={image.src}
               alt={image.alt}

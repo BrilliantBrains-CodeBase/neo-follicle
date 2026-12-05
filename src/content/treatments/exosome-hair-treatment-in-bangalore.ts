@@ -126,6 +126,7 @@ const data: TreatmentPageData = {
         img('result-1', 'Before and after exosome therapy at Neo Follicle.', 1024, 1024),
         img('result-2', 'Before and after exosome therapy showing improved density at Neo Follicle.', 1024, 1024),
         img('result-3', 'Before and after exosome therapy across the crown at Neo Follicle.', 1024, 1024),
+        img('result-4', 'Before and after 8 sessions of exosome therapy at Neo Follicle: a widened parting with visible scalp, then denser hair along the same parting.', 1024, 768),
       ],
     },
     {

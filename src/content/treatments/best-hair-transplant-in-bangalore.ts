@@ -17,11 +17,11 @@
 import { /* HAIR-ASSESSMENT-OFF: ANALYSIS, */ BOOK, CALL } from './ctas'
 import type { TreatmentPageData } from './types'
 
-const img = (n: string, alt: string) => ({
+const img = (n: string, alt: string, width = 650, height = 450) => ({
   src: `/treatments/best-hair-transplant-in-bangalore/${n}.webp`,
   alt,
-  width: 650,
-  height: 450,
+  width,
+  height,
 })
 
 const data: TreatmentPageData = {
@@ -144,6 +144,10 @@ const data: TreatmentPageData = {
         img('result-1', 'Before and after a direct hair transplant at Neo Follicle.'),
         img('result-2', 'Before and after hairline restoration at Neo Follicle.'),
         img('result-3', 'Before and after crown density restoration at Neo Follicle.'),
+        img('result-4', 'DHI hair transplant at Neo Follicle, 5500 grafts: a bald crown before, then regrowth at 7 months and full coverage at 1 year.', 1024, 768),
+        img('result-5', 'DHI hair transplant at Neo Follicle, 5000 grafts, for an NRI patient from Australia: thinning crown before, then denser coverage 13 months after.', 1024, 768),
+        img('result-6', 'DHI hair transplant at Neo Follicle, 4000 grafts: receded frontal hairline before, then a restored hairline 8 months after.', 1024, 768),
+        img('result-7', 'DHI hair transplant at Neo Follicle: thinning frontal scalp before, then the shaved, healing scalp 15 days after surgery.', 1024, 768),
       ],
       points: ['Donor quality', 'Hair thickness', 'Baldness stage', 'Scalp health', 'Recovery'],
       closing: 'No unrealistic promises.',
