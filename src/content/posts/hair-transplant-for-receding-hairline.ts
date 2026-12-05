@@ -3566,8 +3566,8 @@ const post: Post = {
   ],
   "related": [
     "natural-hairline-design-hair-transplants",
-    "dhi-hair-transplant-process-recovery",
-    "donor-area-planning-hair-transplant"
+    "hair-transplant-journey-step-by-step-timeline",
+    "dhi-hair-transplant-process-recovery"
   ]
 }
 

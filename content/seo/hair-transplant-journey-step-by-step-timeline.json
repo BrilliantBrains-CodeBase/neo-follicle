@@ -1,0 +1,229 @@
+{
+  "seo": {
+    "slug": "hair-transplant-journey-step-by-step-timeline",
+    "path": "/hair-transplant-journey-step-by-step-timeline/",
+    "type": "post",
+    "title": "Hair Transplant Journey: Consultation to 12 Months",
+    "description": "A stage-by-stage guide to the hair transplant journey in Bangalore: consultation, procedure day, shedding, regrowth and what to expect up to month 12.",
+    "needsRewrite": false,
+    "descFlagReason": null,
+    "canonical": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/",
+    "robots": "max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og": {
+      "title": "Hair Transplant Journey: Consultation to 12 Months",
+      "description": "A stage-by-stage guide to the hair transplant journey in Bangalore: consultation, procedure day, shedding, regrowth and what to expect up to month 12.",
+      "url": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/",
+      "type": "article",
+      "image": "https://neofollicletransplant.com/blog/hair-transplant-journey-step-by-step-timeline-hero.webp",
+      "siteName": "Neo Follicle Hair Transplant",
+      "locale": "en"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Hair Transplant Journey: Consultation to 12 Months"
+    },
+    "h1": "Hair Transplant Journey: What Happens from Consultation to Month 12",
+    "inSitemap": true,
+    "lastmod": "2026-12-05T09:00:00+05:30"
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://neofollicletransplant.com/#website",
+          "url": "https://neofollicletransplant.com/",
+          "name": "Neo Follicle Hair Transplant Clinic",
+          "inLanguage": "en-IN",
+          "publisher": {
+            "@id": "https://neofollicletransplant.com/#clinic"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#breadcrumblist",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://neofollicletransplant.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Our Blogs",
+              "item": "https://neofollicletransplant.com/our-blogs/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Hair Transplant Journey: What Happens from Consultation to Month 12"
+            }
+          ]
+        },
+        {
+          "@type": "MedicalWebPage",
+          "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#webpage",
+          "url": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/",
+          "inLanguage": "en-IN",
+          "name": "Hair Transplant Journey: What Happens from Consultation to Month 12",
+          "description": "A stage-by-stage guide to the hair transplant journey in Bangalore: consultation, procedure day, shedding, regrowth and what to expect up to month 12.",
+          "datePublished": "2026-12-05T09:00:00+05:30",
+          "dateModified": "2026-12-05T09:00:00+05:30",
+          "isPartOf": {
+            "@id": "https://neofollicletransplant.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#breadcrumblist"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#primaryimage"
+          },
+          "mainEntity": {
+            "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#blogposting"
+          },
+          "about": [
+            {
+              "@type": "MedicalCondition",
+              "name": "Androgenetic Alopecia"
+            },
+            {
+              "@type": "Thing",
+              "name": "Hair Transplant Recovery Timeline"
+            }
+          ],
+          "lastReviewed": "2026-12-05",
+          "reviewedBy": {
+            "@id": "https://neofollicletransplant.com/dr-sandeep-mahapatra-hair-transplant-surgeon/#physician"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#primaryimage",
+          "url": "https://neofollicletransplant.com/blog/hair-transplant-journey-step-by-step-timeline-hero.webp",
+          "contentUrl": "https://neofollicletransplant.com/blog/hair-transplant-journey-step-by-step-timeline-hero.webp",
+          "width": 1600,
+          "height": 837,
+          "caption": "Illustrated timeline of the hair transplant journey from consultation to month 12",
+          "inLanguage": "en-IN"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#blogposting",
+          "mainEntityOfPage": {
+            "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#webpage"
+          },
+          "headline": "Hair Transplant Journey: What Happens from Consultation to Month 12",
+          "description": "A stage-by-stage guide to the hair transplant journey in Bangalore: consultation, procedure day, shedding, regrowth and what to expect up to month 12.",
+          "image": {
+            "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#primaryimage"
+          },
+          "author": {
+            "@id": "https://neofollicletransplant.com/dr-sandeep-mahapatra-hair-transplant-surgeon/#physician"
+          },
+          "publisher": {
+            "@id": "https://neofollicletransplant.com/#clinic"
+          },
+          "datePublished": "2026-12-05T09:00:00+05:30",
+          "dateModified": "2026-12-05T09:00:00+05:30",
+          "inLanguage": "en-IN",
+          "isAccessibleForFree": true,
+          "articleSection": [
+            "Hair Transplant",
+            "Recovery and Aftercare"
+          ],
+          "keywords": [
+            "hair transplant",
+            "hair transplant journey",
+            "hair transplant bangalore",
+            "is hair transplant permanent",
+            "hair transplantation",
+            "DHI hair transplant"
+          ],
+          "about": [
+            {
+              "@type": "MedicalCondition",
+              "name": "Androgenetic Alopecia"
+            },
+            {
+              "@type": "MedicalProcedure",
+              "name": "Hair Transplant"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How long does the full hair transplant journey take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Procedure day is a single visit, but the full journey usually takes about a year, and sometimes longer, for the hair to mature. Follow-up visits during this time help the doctor monitor healing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is hair transplant painful?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The scalp is numbed with local anaesthesia, so most people feel pressure rather than pain during the procedure. Mild discomfort afterwards is usually managed with medicines the doctor prescribes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does transplanted hair fall out after a few weeks?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Shedding is a recognised stage. The visible hair shaft falls out while the follicle rests beneath the skin and later produces new hair."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When will I see new hair growth?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Early, fine growth often begins in the months after surgery and becomes thicker over the following months. The pace differs from person to person."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is hair transplant permanent?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Transplanted hair tends to last because donor follicles are generally resistant to pattern hair loss. Your existing non-transplanted hair may still thin over time, so long-term planning matters."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When can I go back to work and normal activity?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Many people resume light desk work within a few days, but your doctor will advise on exercise, swimming, sun exposure and other activities based on your case."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is DHI hair transplant?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DHI is a technique in which follicles are implanted using a specialised pen-like device that lets the doctor control depth and direction. Whether it suits you depends on your assessment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who is a suitable candidate for a hair transplant?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Suitability depends on the cause and stability of hair loss, donor area quality, general health and realistic expectations. A doctor's assessment is the only reliable way to decide."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,29 @@ import type { PostSummary } from './types'
 
 export const postSummaries: PostSummary[] = [
   {
+    "slug": "hair-transplant-journey-step-by-step-timeline",
+    "path": "/hair-transplant-journey-step-by-step-timeline/",
+    "title": "Hair Transplant Journey: What Happens from Consultation to Month 12",
+    "excerpt": "A stage-by-stage guide to the hair transplant journey in Bangalore: consultation, procedure day, shedding, regrowth and what to expect up to month 12.",
+    "summary": "",
+    "category": "Hair Transplant",
+    "datePublished": "2026-12-05T09:00:00+05:30",
+    "dateModified": "2026-12-05T09:00:00+05:30",
+    "readingMinutes": 7,
+    "card": {
+      "src": "/blog/hair-transplant-journey-step-by-step-timeline.webp",
+      "alt": "Illustrated timeline of the hair transplant journey from consultation to month 12",
+      "width": 1200,
+      "height": 628
+    },
+    "hero": {
+      "src": "/blog/hair-transplant-journey-step-by-step-timeline-hero.webp",
+      "alt": "Illustrated timeline of the hair transplant journey from consultation to month 12",
+      "width": 1600,
+      "height": 837
+    }
+  },
+  {
     "slug": "hair-transplant-for-women-causes-candidacy",
     "path": "/hair-transplant-for-women-causes-candidacy/",
     "title": "Hair Transplant for Women: Causes, Candidacy and Options",

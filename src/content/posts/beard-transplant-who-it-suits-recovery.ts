@@ -656,9 +656,9 @@ const post: Post = {
     }
   ],
   "related": [
+    "hair-transplant-journey-step-by-step-timeline",
     "hair-transplant-for-women-causes-candidacy",
-    "why-surgical-magnification-matters-in-hair-transplant-surgery",
-    "dhi-hair-transplant-process-recovery"
+    "why-surgical-magnification-matters-in-hair-transplant-surgery"
   ]
 }
 

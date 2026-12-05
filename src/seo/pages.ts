@@ -97,7 +97,7 @@ export const pages: PageSeo[] = [
     },
     "h1": "Try Our Free AI Hair Assessment Report & Cost Calculator",
     "inSitemap": false,
-    "lastmod": "2026-09-21T11:45:00+05:30"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "alopecia-areata-treatment-in-bangalore",
@@ -193,7 +193,7 @@ export const pages: PageSeo[] = [
     },
     "h1": "Best Hair Transplant Clinic in Bangalore",
     "inSitemap": false,
-    "lastmod": "2026-09-21T11:45:00+05:30"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "best-hair-transplant-in-bangalore",
@@ -257,7 +257,7 @@ export const pages: PageSeo[] = [
     },
     "h1": "Direct Hair Transplant for Men in Bangalore",
     "inSitemap": true,
-    "lastmod": "2026-09-19T11:19:46+05:30"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "best-hair-transplant-surgeon-in-bangalore-lp",
@@ -289,7 +289,7 @@ export const pages: PageSeo[] = [
     },
     "h1": "Top Hair Transplant Surgeon in Bangalore – Dr. Sandeep Mahapatra",
     "inSitemap": false,
-    "lastmod": "2026-09-21T11:45:00+05:30"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "best-prp-hair-treatment-in-bangalore",
@@ -385,7 +385,7 @@ export const pages: PageSeo[] = [
     },
     "h1": "Our Blogs",
     "inSitemap": false,
-    "lastmod": "2026-09-25T15:45:25+05:30"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "celebrity-hair-transplant",
@@ -481,7 +481,7 @@ export const pages: PageSeo[] = [
     },
     "h1": "Hair Transplant Cost in Bangalore",
     "inSitemap": false,
-    "lastmod": "2026-10-29T13:52:08+00:00"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "dandruff-treatment-in-bangalore",
@@ -897,7 +897,7 @@ export const pages: PageSeo[] = [
     },
     "h1": null,
     "inSitemap": false,
-    "lastmod": "2026-09-20T10:38:31+05:30"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "hair-conditions-we-treat",
@@ -1825,7 +1825,7 @@ export const pages: PageSeo[] = [
     },
     "h1": null,
     "inSitemap": false,
-    "lastmod": "2026-09-20T10:38:31+05:30"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "unethical-practices-in-hair-transplantation",
@@ -2148,6 +2148,38 @@ export const pages: PageSeo[] = [
     "lastmod": "2026-12-03T09:00:00+05:30"
   },
   {
+    "slug": "hair-transplant-journey-step-by-step-timeline",
+    "path": "/hair-transplant-journey-step-by-step-timeline/",
+    "type": "post",
+    "title": "Hair Transplant Journey: Consultation to 12 Months",
+    "description": "A stage-by-stage guide to the hair transplant journey in Bangalore: consultation, procedure day, shedding, regrowth and what to expect up to month 12.",
+    "needsRewrite": false,
+    "descFlagReason": null,
+    "canonical": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og": {
+      "title": "Hair Transplant Journey: Consultation to 12 Months",
+      "description": "A stage-by-stage guide to the hair transplant journey in Bangalore: consultation, procedure day, shedding, regrowth and what to expect up to month 12.",
+      "url": "https://neofollicletransplant.com/hair-transplant-journey-step-by-step-timeline/",
+      "type": "article",
+      "image": "https://neofollicletransplant.com/og/hair-transplant-journey-step-by-step-timeline.jpg",
+      "siteName": "Neo Follicle Hair Transplant",
+      "locale": "en_IN",
+      "imageAlt": "Hair Transplant Journey: What Happens from Consultation to Month 12",
+      "imageWidth": 1200,
+      "imageHeight": 630
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Hair Transplant Journey: Consultation to 12 Months",
+      "description": "A stage-by-stage guide to the hair transplant journey in Bangalore: consultation, procedure day, shedding, regrowth and what to expect up to month 12.",
+      "image": "https://neofollicletransplant.com/og/hair-transplant-journey-step-by-step-timeline.jpg"
+    },
+    "h1": "Hair Transplant Journey: What Happens from Consultation to Month 12",
+    "inSitemap": true,
+    "lastmod": "2026-12-05T09:00:00+05:30"
+  },
+  {
     "slug": "how-to-stop-hair-fall-causes-treatments",
     "path": "/how-to-stop-hair-fall-causes-treatments/",
     "type": "post",
@@ -2273,7 +2305,7 @@ export const pages: PageSeo[] = [
     },
     "h1": "Thank You",
     "inSitemap": false,
-    "lastmod": "2026-11-04T10:41:51+05:30"
+    "lastmod": "2026-11-24T11:38:49+05:30"
   },
   {
     "slug": "why-surgical-magnification-matters-in-hair-transplant-surgery",

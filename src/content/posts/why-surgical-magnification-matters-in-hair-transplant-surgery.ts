@@ -577,7 +577,7 @@ const post: Post = {
   "related": [
     "dhi-hair-transplant-process-recovery",
     "hair-transplant-cost-bangalore-what-decides-price",
-    "donor-area-planning-hair-transplant"
+    "hair-transplant-journey-step-by-step-timeline"
   ]
 }
 

@@ -639,8 +639,8 @@ const post: Post = {
   ],
   "related": [
     "why-surgical-magnification-matters-in-hair-transplant-surgery",
-    "hair-transplant-for-receding-hairline",
-    "hair-transplant-for-women-causes-candidacy"
+    "hair-transplant-journey-step-by-step-timeline",
+    "hair-transplant-for-receding-hairline"
   ]
 }
 

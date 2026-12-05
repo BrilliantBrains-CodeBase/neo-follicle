@@ -683,9 +683,9 @@ const post: Post = {
     }
   ],
   "related": [
+    "hair-transplant-journey-step-by-step-timeline",
     "gfc-hair-treatment-who-it-may-suit",
-    "female-hair-loss",
-    "male-pattern-hair-loss"
+    "female-hair-loss"
   ]
 }
 
